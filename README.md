@@ -1,2 +1,3 @@
 # EasyX-GoBang
-This is my homework, a simple programming exercise.It is immature because I am a beginner. He once again sparked my interest in learning programming.
+  25年10月份在学习完C++基本语法后，在有一个简单的框架下，我独立完成了五子棋小游戏的代码实现，起初只是在黑色框框中用0，1，2来代表棋盘、白子、黑子；后来简单学习了ExsyX后，对进行了小升级，让它看起来有形有色；
+  其中映像最深的就是写 判断棋子胜负的方法， 那时我坚信我自己能够独立写出这个方法，最后完成时，即使它运行达到了预期，但它最初的样子很丑、很幼稚； 后来，在学习到深度优先算法时，我得到启发，再次对这个方法进行优化，得到了它现在的样子，同样是遍历八个方向判断是否有五个同色棋子相连接， 在经优化后，它显得更美观、更清晰；
